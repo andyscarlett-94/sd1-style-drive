@@ -1,10 +1,10 @@
 [
   {
-    "name": "SD1 Style Drive",
+    "name": "Yellow Overdrive",
     "author": "Andrew",
-    "path": "Plugins/SD1.zip",
+    "path": "Plugins/yellow overdrive.zip",
     "patch": "SD1.pd",
-    "formats": ["AU, Standalone"],
+    "formats": ["AU", "Standalone"],
     "type": "fx",
     "version": "1.0.0"
   }
